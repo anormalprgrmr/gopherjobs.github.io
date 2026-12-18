@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Software Engineer</title>
+    <style>
+        body{font-family:Inter, Arial, Helvetica, sans-serif;background:#f7fafc;color:#111;margin:0;padding:20px}
+        .wrap{max-width:900px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 8px 24px rgba(12,20,30,0.06)}
+        h1{margin:0 0 8px 0}
+        .meta{color:#6b7280;font-size:13px;margin-bottom:8px}
+        .apply{display:inline-block;background:#0ea5a6;color:#fff;padding:8px 12px;border-radius:6px;text-decoration:none}
+        .back{display:inline-block;margin-left:12px;color:#374151;text-decoration:none}
+        .section{margin-top:16px}
+        .apply-section {display: flex;align-items: center;gap: 12px;}
+        .apply-section .apply {margin-left: auto;}
+
+         
+        .desc {line-height:1.6;font-size:15px;color:#111;}
+        .desc h1,.desc h2,.desc h3 {margin-top:20px;margin-bottom:10px;}
+        .desc pre{background:#f8fafc;padding:12px;border-radius:6px;border:1px solid #eef2f7;overflow-x:auto}
+        .desc code{background:#f1f5f9;padding:2px 4px;border-radius:4px}
+        .desc ul{padding-left:20px;margin:8px 0}
+        .desc p{margin:10px 0}
+
+        footer{margin-top:18px;text-align:center;color:#94a3b8}
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>Software Engineer</h1>
+    <div class="meta">Latchform • Berlin, Berlin, Germany • fulltime</div>
+
+
+    <div class="section apply-section">
+        <a class="back" href="../list1.html">Back to Home</a>
+        <a class="apply" href="https://www.linkedin.com/jobs/view/4502962973" target="_blank" rel="noopener">Apply</a>
+    </div>
+
+    <div class="section">
+        <strong>Remote:</strong> Yes •
+        <strong>Relocation:</strong> No
+    </div>
+
+    <div class="section">
+        <h3>Description</h3>
+        <div class="desc"><p>Latchform is a small application security consultancy, and our developers are spread out. The engineering team currently sits in San Francisco, so we are adding a Software Engineer in Germany to give us coverage closer to European working hours. You work full-time, remotely, from anywhere in Germany, and the colleagues you work with most days are in San Francisco, nine hours behind. That means calls land in your late afternoon or evening, and a few of them will, so we agree times for them in advance.</p>
+<p>The job is on our own team. You build and maintain the tooling we use to run reviews: the scripts that replay requests against a staging environment, the checks that follow a session through sign-out and password change, and the small internal services that hold results and reproduce findings.</p>
+<p><strong>In scope</strong></p>
+<ul>
+<li>Write and maintain Python scripts that send test requests to APIs.</li>
+<li>Extend our check for roles, tenants and session handling.</li>
+<li>Read stack traces and dependency reports and write down what you found.</li>
+<li>Keep internal services and their Postgres tables working as they grow.</li>
+<li>Review a teammate's script or pull request before it goes into a review.</li>
+</ul>
+<p><strong>Out of scope</strong></p>
+<ul>
+<li>Client work carried out inside a customer's systems or under their tickets.</li>
+<li>Sales, pricing and the agreements signed before a review starts.</li>
+</ul>
+<p><strong>Before you apply, check</strong></p>
+<ul>
+<li>You have written working Python (studies, an internship, a side project) and can read code you did not write.</li>
+<li>You can send an HTTP request with curl or Postman and follow the response.</li>
+<li>You have used Git, including branches and pull requests, on a shared repository.</li>
+<li>You have written some SQL and can read a table with a join in it.</li>
+</ul>
+<p><strong>Also counts</strong>
+A REST API you have built or tested yourself, a Docker container you got running, a small Flask or Django app, a bug you found in someone else's code and reported, an OWASP Top 10 walkthrough you worked through on your own.</p>
+<p><strong>What Latchform covers</strong></p>
+<ul>
+<li>Permanent full-time contract, from home anywhere in Germany</li>
+<li>30 days' holiday a year plus public holidays</li>
+<li>A company pension (bAV) that Latchform pays into</li>
+<li>A yearly budget for training, certifications and conference tickets</li>
+<li>A laptop, a second screen and a home office allowance</li>
+<li>Flexible hours, with team calls agreed in advance</li>
+</ul>
+<p><strong>Company note</strong>
+Latchform reviews applications for software product teams, and each review ends with a written report, a discussion of the findings and one follow-up. The firm is based in San Francisco and works with groups that build and ship their own product.</p>
+</div>
+    </div>
+
+    <footer>
+        <a href="https://github.com/milad-rasouli">Created by Milad Rasouli</a>
+    </footer>
+</div>
+
+<script>
+    (function(){
+        const el = document.getElementById('createdAt');
+        if(!el) return;
+        const ts = Number(el.textContent) * 1000;
+        const d = new Date(ts);
+        el.textContent = d.toLocaleString();
+    })();
+</script>
+</body>
+</html>
